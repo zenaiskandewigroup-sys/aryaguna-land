@@ -80,14 +80,10 @@
     a{color:inherit;text-decoration:none}
     button{font:inherit}
     .container{width:min(var(--container),calc(100% - 56px));margin:auto}
-
-    /* Demo Ribbon & EKSA Utility Topbar */
     .demo-ribbon{position:relative;z-index:30;width:100%;padding:8px 12px;text-align:center;background:var(--ribbon-bg);color:var(--ribbon-text);font:700 9px var(--body);letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid rgba(198,162,94,.2)}
     .announcement{min-height:36px;padding:7px 0;background:var(--dark);color:rgba(247,245,240,.9);font:600 10px var(--body);letter-spacing:.08em;display:flex;align-items:center}
     .announcement .container{display:flex;justify-content:space-between;align-items:center;gap:14px}
     .topline{display:flex;align-items:center;gap:20px;color:var(--accent);font-weight:700}
-
-    /* Sticky White Corporate Header */
     .header{height:82px;background:rgba(255,255,255,.97);display:flex;align-items:center;position:sticky;top:0;z-index:25;border-bottom:1px solid rgba(15,41,34,.08);backdrop-filter:blur(12px)}
     .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand{display:flex;align-items:center;gap:13px;min-width:200px}
@@ -111,8 +107,6 @@
     .arrow{font-size:15px;line-height:1}
     .menu-toggle{display:none;width:44px;height:44px;background:var(--dark);border:0;border-radius:var(--radius);color:#fff;cursor:pointer}
     .menu-toggle span{display:block;width:18px;height:1.5px;background:var(--accent);margin:5px auto;transition:.2s}
-
-    /* Hero */
     .hero{min-height:min(680px,calc(100svh - 118px));position:relative;display:flex;align-items:center;overflow:hidden;background:var(--deep);color:#fff}
     .hero-photo,.hero-shade{position:absolute;inset:0;width:100%;height:100%}
     .hero-photo{object-fit:cover;object-position:center;opacity:.92}
@@ -121,7 +115,7 @@
     .hero-content{max-width:700px}
     .eyebrow{font:700 10px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--accent-dark);display:flex;align-items:center;gap:12px}
     .eyebrow:before{content:'';height:1px;width:28px;background:currentColor}
-    .hero .eyebrow,.services .eyebrow,.closing .eyebrow,.contact-panel .eyebrow,.quick-section .eyebrow{color:var(--accent)}
+    .hero .eyebrow,.services .eyebrow,.closing .eyebrow,.booking-card .eyebrow,.quick-section .eyebrow{color:var(--accent)}
     .hero h1{font:600 clamp(46px,7vw,86px)/1.02 var(--heading);letter-spacing:-.02em;white-space:pre-line;margin:20px 0 20px;color:#fff}
     .hero p{font-size:14.5px;line-height:1.85;color:rgba(247,245,240,.84);max-width:540px;margin:0}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
@@ -129,26 +123,20 @@
     .hero-badge{background:rgba(15,41,34,.82);border:1px solid rgba(198,162,94,.48);border-radius:var(--radius);padding:20px 24px;backdrop-filter:blur(10px);min-width:225px;text-align:left;box-shadow:0 20px 44px rgba(0,0,0,.28)}
     .hero-badge span{display:block;font-size:9px;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-bottom:7px}
     .hero-badge strong{display:block;font:600 24px var(--heading);color:#fff;letter-spacing:.01em}
-
-    /* EKSA 4-Column Stat Bar */
     .stats-strip{position:relative;z-index:5;margin-top:-48px;padding-bottom:10px}
     .stats-box{background:var(--dark);border:1px solid rgba(198,162,94,.28);border-radius:var(--radius);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden;box-shadow:0 24px 52px rgba(11,27,23,.16)}
     .stat-card{padding:26px 24px;border-right:1px solid rgba(247,245,240,.12);text-align:center}
     .stat-card:last-child{border-right:0}
     .stat-card strong{display:block;font:600 clamp(30px,3.2vw,42px)/1.05 var(--heading);color:var(--accent);letter-spacing:.01em}
     .stat-card span{display:block;margin-top:8px;font-size:11px;font-weight:500;color:rgba(247,245,240,.78);line-height:1.5}
-
-    /* Sections Shared */
     .section{padding:96px 0}
-    .section-heading{max-width:680px;margin-bottom:46px}
+    .section-heading{max-width:700px;margin-bottom:46px}
     .section-heading.center{margin:0 auto 48px;text-align:center}
     .section-heading.center .eyebrow{justify-content:center}
     .section-heading.center .eyebrow:after{content:'';height:1px;width:28px;background:currentColor}
     .intro-copy h2,.section-heading h2,.closing h2,.contact h2{font:600 clamp(34px,4.5vw,54px)/1.1 var(--heading);letter-spacing:-.015em;margin:16px 0;color:var(--dark)}
-    .intro-copy>p,.section-heading>p,.contact-lead{font-size:13.5px;line-height:1.9;color:var(--muted);max-width:600px;margin:0}
+    .intro-copy>p,.section-heading>p,.contact-lead{font-size:13.5px;line-height:1.9;color:var(--muted);max-width:620px;margin:0}
     .section-heading.center>p{margin:0 auto}
-
-    /* Intro + Visi Misi */
     .intro-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:7%;align-items:center}
     .intro-media-wrap{position:relative;padding:0 0 22px 22px}
     .intro-media-wrap:before{content:'';position:absolute;left:0;bottom:0;top:24px;right:24px;border:1.5px solid var(--accent);border-radius:var(--radius);pointer-events:none}
@@ -162,8 +150,6 @@
     .vm-card p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
     .text-link{display:inline-flex;align-items:center;gap:12px;margin-top:28px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dark);border-bottom:1.5px solid var(--accent);padding-bottom:8px;transition:.2s}
     .text-link:hover{color:var(--accent-dark);gap:16px}
-
-    /* Services (Lini Bisnis) */
     .services{background:var(--dark);color:#fff}
     .services h2,.closing h2{color:#fff}
     .services .section-heading>p,.closing p{color:rgba(247,245,240,.72)}
@@ -177,20 +163,16 @@
     .service-number{color:var(--accent);font:700 10px var(--body);letter-spacing:.2em}
     .service-body h3{font:600 26px/1.18 var(--heading);margin:12px 0 10px;color:#fff}
     .service-body p{font-size:12.5px;line-height:1.8;color:rgba(247,245,240,.72);margin:0}
-
-    /* EKSA Ford-style Quick Action Band */
     .quick-section{background:linear-gradient(135deg,#13352c 0%,var(--deep) 100%);border-top:1px solid rgba(198,162,94,.25);padding:54px 0;color:#fff}
     .quick-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:36px;align-items:center}
     .quick-copy h2{font:600 clamp(28px,3.4vw,40px)/1.12 var(--heading);color:#fff;margin:12px 0 10px}
     .quick-copy p{font-size:13px;line-height:1.75;color:rgba(247,245,240,.76);margin:0}
     .quick-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .quick-tile{background:#fff;color:var(--dark);border-radius:var(--radius);padding:22px 16px;text-align:center;display:grid;gap:8px;justify-items:center;border:1px solid transparent;transition:.22s}
+    .quick-tile{background:#fff;color:var(--dark);border-radius:var(--radius);padding:22px 16px;text-align:center;display:grid;gap:8px;justify-items:center;border:1px solid transparent;transition:.22s;cursor:pointer}
     .quick-tile:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.22)}
     .quick-icon{width:46px;height:46px;border-radius:50%;background:var(--bg);color:var(--dark);display:grid;place-items:center;border:1px solid var(--line)}
     .quick-tile strong{font-size:12px;font-weight:700;letter-spacing:.01em}
     .quick-tile small{font-size:10.5px;color:var(--muted);line-height:1.4}
-
-    /* Projects / Unit Cluster Showcase */
     .projects{background:var(--bg)}
     .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
     .project-grid.layout-grid-3{grid-template-columns:repeat(3,1fr)}
@@ -210,10 +192,8 @@
     .project-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
     .project-price small{display:block;font-size:9px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
     .project-price strong{font:700 17px var(--body);color:var(--dark)}
-    .unit-btn{display:inline-flex;align-items:center;gap:6px;background:var(--dark);color:#fff;padding:10px 14px;border-radius:var(--radius);font-size:10.5px;font-weight:700;letter-spacing:.04em;transition:.2s;white-space:nowrap}
+    .unit-btn{display:inline-flex;align-items:center;gap:6px;background:var(--dark);color:#fff;padding:10px 15px;border:0;border-radius:var(--radius);font-size:10.5px;font-weight:700;letter-spacing:.04em;transition:.2s;white-space:nowrap;cursor:pointer}
     .unit-btn:hover{background:var(--accent);color:var(--deep)}
-
-    /* Values (GSP-style Bordered Feature Cards) */
     .values{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
     .value-card{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:26px 22px;transition:.2s}
@@ -221,37 +201,66 @@
     .value-card>span{display:inline-block;font:700 10px var(--body);letter-spacing:.2em;color:var(--accent-dark);margin-bottom:14px}
     .value-card h3{font:600 24px/1.18 var(--heading);color:var(--dark);margin:0 0 10px}
     .value-card p{font-size:12.5px;line-height:1.75;color:var(--muted);margin:0}
-
-    /* Closing Banner */
-    .closing{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:100px 0;text-align:center}
+    .closing{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:96px 0;text-align:center}
     .closing-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.24}
     .closing .container{position:relative;z-index:1;max-width:760px}
     .closing .eyebrow{justify-content:center}
     .closing .eyebrow:after{content:'';height:1px;width:28px;background:currentColor}
     .closing p{font-size:14px;line-height:1.85;margin:0 auto 28px;max-width:560px}
-
-    /* Contact & Marketing Gallery */
     .contact{background:var(--bg)}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}
-    .contact-list{border-top:1px solid var(--line);margin-top:24px}
-    .contact-item{padding:16px 0;border-bottom:1px solid var(--line)}
-    .contact-item span{display:block;font-size:9.5px;font-weight:700;color:var(--accent-dark);letter-spacing:.15em;text-transform:uppercase;margin-bottom:5px}
-    .contact-item strong,.contact-item a{font-size:13.5px;font-weight:600;color:var(--dark);overflow-wrap:anywhere}
-    .contact-item a:hover{color:var(--accent-dark)}
-    .contact-panel{background:var(--dark);color:#fff;padding:38px;border-radius:var(--radius);border:1px solid rgba(198,162,94,.28);box-shadow:0 24px 48px rgba(11,27,23,.14)}
-    .contact-panel h3{font:600 32px/1.15 var(--heading);margin:14px 0 10px;color:#fff}
-    .contact-panel p{font-size:12.5px;line-height:1.75;color:rgba(247,245,240,.75);margin:0}
-    .contact-panel .btn{margin-top:16px}
-    .contact-form{display:grid;gap:13px;margin-top:20px}
-    .contact-form label{display:grid;gap:5px}
-    .contact-form label span{font-size:9.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
-    .contact-form input,.contact-form textarea{width:100%;padding:12px 13px;background:var(--deep);border:1px solid rgba(247,245,240,.18);border-radius:var(--radius);color:#fff;font:12.5px var(--body)}
-    .contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent)}
-    .contact-form .btn{margin-top:4px;width:fit-content}
-    .form-status{font-size:11.5px;color:var(--accent);margin:2px 0 0;min-height:1em}
-    .maps-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:11.5px;font-weight:600;color:var(--accent);border-bottom:1px solid rgba(198,162,94,.45);padding-bottom:3px}
-
-    /* Footer & Floating WA */
+    .booking-card{background:var(--dark);color:#fff;border-radius:calc(var(--radius) + 4px);border:1px solid rgba(198,162,94,.32);box-shadow:0 28px 60px rgba(11,27,23,.18);overflow:hidden}
+    .booking-card.is-pulse{animation:cardPulse .85s ease}
+    @keyframes cardPulse{0%{box-shadow:0 0 0 0 rgba(198,162,94,.65),0 28px 60px rgba(11,27,23,.18)}100%{box-shadow:0 0 0 14px rgba(198,162,94,0),0 28px 60px rgba(11,27,23,.18)}}
+    .booking-form-grid{display:grid;grid-template-columns:1fr 1.05fr}
+    .booking-col{padding:36px 34px;min-width:0}
+    .booking-col-units{background:rgba(11,27,23,.52);border-right:1px solid rgba(198,162,94,.2)}
+    .step-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}
+    .step-head h3{font:600 28px/1.12 var(--heading);color:#fff;margin:0 0 4px}
+    .step-head p{font-size:11.5px;color:rgba(247,245,240,.68);margin:0;line-height:1.5}
+    .selected-count{flex-shrink:0;font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--deep);background:var(--accent);padding:5px 10px;border-radius:999px;white-space:nowrap}
+    .unit-selector-list{display:grid;gap:11px;max-height:460px;overflow-y:auto;padding-right:3px}
+    .unit-selector-list::-webkit-scrollbar{width:5px}
+    .unit-selector-list::-webkit-scrollbar-thumb{background:rgba(198,162,94,.4);border-radius:999px}
+    .unit-option{position:relative;display:grid;grid-template-columns:72px 1fr 22px;gap:13px;align-items:center;padding:11px;background:rgba(255,255,255,.04);border:1px solid rgba(247,245,240,.14);border-radius:var(--radius);cursor:pointer;transition:.2s;user-select:none}
+    .unit-option:hover{border-color:rgba(198,162,94,.55);background:rgba(255,255,255,.07)}
+    .unit-option input{position:absolute;opacity:0;pointer-events:none}
+    .unit-option.is-selected{border-color:var(--accent);background:rgba(198,162,94,.13);box-shadow:inset 0 0 0 1px rgba(198,162,94,.25)}
+    .unit-option-thumb{width:72px;height:60px;border-radius:4px;overflow:hidden;background:#1a362e;position:relative;flex-shrink:0}
+    .unit-option-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .unit-option-info{min-width:0;display:grid;gap:3px}
+    .unit-option-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    .unit-mini-status{font-size:8.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:rgba(198,162,94,.14);padding:2px 6px;border-radius:3px}
+    .unit-mini-loc{font-size:10px;color:rgba(247,245,240,.62)}
+    .unit-option-title{font:600 18px/1.15 var(--heading);color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .unit-option-spec{font-size:10.5px;color:rgba(247,245,240,.72);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .unit-option-price{font-size:11.5px;font-weight:700;color:var(--accent)}
+    .unit-check{width:22px;height:22px;border-radius:4px;border:1.5px solid rgba(247,245,240,.35);display:grid;place-items:center;color:transparent;font-size:13px;font-weight:800;transition:.18s}
+    .unit-option.is-selected .unit-check{background:var(--accent);border-color:var(--accent);color:var(--deep)}
+    .unit-option-other{grid-template-columns:1fr 22px;padding:13px 14px;border-style:dashed;border-color:rgba(198,162,94,.42);background:rgba(198,162,94,.04)}
+    .unit-option-other .unit-option-title{font:600 13px/1.35 var(--body);white-space:normal}
+    .booking-fields{display:grid;gap:14px}
+    .field-group{display:grid;gap:6px}
+    .field-label{font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+    .field-row-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .purpose-pills{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .purpose-pill{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;min-height:42px;padding:8px 10px;border-radius:var(--radius);border:1px solid rgba(247,245,240,.18);background:var(--deep);color:rgba(247,245,240,.84);font-size:11px;font-weight:600;line-height:1.25;cursor:pointer;transition:.18s}
+    .purpose-pill:hover{border-color:rgba(198,162,94,.55)}
+    .purpose-pill input{position:absolute;opacity:0;pointer-events:none}
+    .purpose-pill.is-active{background:rgba(198,162,94,.16);border-color:var(--accent);color:#fff;box-shadow:inset 0 0 0 1px rgba(198,162,94,.2)}
+    .booking-fields input[type="text"],.booking-fields input[type="tel"],.booking-fields input[type="date"],.booking-fields select,.booking-fields textarea{width:100%;padding:12px 13px;background:var(--deep);border:1px solid rgba(247,245,240,.18);border-radius:var(--radius);color:#fff;font:12.5px var(--body);color-scheme:dark;transition:.18s}
+    .booking-fields input:focus,.booking-fields select:focus,.booking-fields textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(198,162,94,.15)}
+    .booking-fields textarea{resize:vertical;min-height:68px}
+    .booking-submit{width:100%;padding:16px 20px;font-size:12px;margin-top:4px}
+    .booking-helper{font-size:11px;color:rgba(247,245,240,.62);text-align:center;margin:0;line-height:1.5}
+    .form-status{font-size:11.5px;color:var(--accent);margin:0;min-height:1em;text-align:center;line-height:1.6}
+    .form-status a{display:inline-block;margin-top:6px;padding:7px 12px;border-radius:4px;border:1px solid var(--accent);color:#fff;font-weight:700;font-size:11px}
+    .form-status a:hover{background:var(--accent);color:var(--deep)}
+    .contact-info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+    .contact-info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;gap:6px;align-content:start}
+    .contact-info-card span{font-size:9px;font-weight:700;color:var(--accent-dark);letter-spacing:.16em;text-transform:uppercase}
+    .contact-info-card strong,.contact-info-card a{font-size:12.5px;font-weight:600;color:var(--dark);line-height:1.55;overflow-wrap:anywhere}
+    .contact-info-card a:hover{color:var(--accent-dark)}
+    .maps-link{display:inline-flex;align-items:center;gap:5px;margin-top:4px;font-size:11px;font-weight:700;color:var(--accent-dark);border-bottom:1px solid rgba(168,132,66,.45);padding-bottom:2px;width:fit-content}
     .footer{background:var(--footer);color:#fff;padding:30px 0;border-top:1px solid rgba(198,162,94,.18)}
     .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
     .footer small{font-size:10.5px;color:rgba(247,245,240,.65);line-height:1.8}
@@ -262,18 +271,18 @@
     .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
     .reveal.visible{opacity:1;transform:none}
     .error{margin:40px auto;max-width:700px;padding:25px;background:#fff;border-left:4px solid var(--accent);border-radius:var(--radius);font:13px var(--body)}
-
-    /* Responsive */
     @media(max-width:960px){
       .nav{gap:14px}.nav a{font-size:11px}.header-cta{display:none}
       .hero-grid{flex-direction:column;align-items:flex-start;padding:74px 0 92px}
       .stats-box{grid-template-columns:repeat(2,1fr)}
       .stat-card:nth-child(2){border-right:0}
       .stat-card:nth-child(1),.stat-card:nth-child(2){border-bottom:1px solid rgba(247,245,240,.12)}
-      .intro-grid,.quick-grid,.contact-grid{gap:40px;grid-template-columns:1fr}
+      .intro-grid,.quick-grid{gap:40px;grid-template-columns:1fr}
       .intro-media{min-height:420px}
-      .services-grid{grid-template-columns:repeat(2,1fr)}
-      .values-grid{grid-template-columns:repeat(2,1fr)}
+      .services-grid,.values-grid,.contact-info-grid{grid-template-columns:repeat(2,1fr)}
+      .booking-form-grid{grid-template-columns:1fr}
+      .booking-col-units{border-right:0;border-bottom:1px solid rgba(198,162,94,.2)}
+      .unit-selector-list{max-height:none}
       .project-grid.layout-grid-3{grid-template-columns:repeat(2,1fr)}
     }
     @media(max-width:680px){
@@ -289,9 +298,15 @@
       .hero{min-height:auto}.hero-grid{padding:64px 0 82px;gap:24px}.hero h1{font-size:clamp(40px,12vw,58px)}.hero p{font-size:13px}.hero-bottom{margin-top:26px}.hero-badge{min-width:0;width:100%}
       .stats-strip{margin-top:-32px}.stat-card{padding:20px 14px}
       .section{padding:68px 0}.intro-media-wrap{padding:0 0 14px 14px}.intro-media-wrap:before{top:14px;right:14px}.intro-media{min-height:320px}.vm-grid{grid-template-columns:1fr}
-      .services-grid,.quick-cards,.project-grid,.project-grid[class*="layout-"],.values-grid{grid-template-columns:1fr;gap:14px}
+      .services-grid,.quick-cards,.project-grid,.project-grid[class*="layout-"],.values-grid,.contact-info-grid{grid-template-columns:1fr;gap:14px}
       .project-foot{flex-direction:column;align-items:flex-start}.unit-btn{width:100%;justify-content:center}
-      .closing{padding:72px 0}.contact-panel{padding:26px}
+      .booking-col{padding:24px 18px}
+      .field-row-2,.purpose-pills{grid-template-columns:1fr}
+      .unit-option{grid-template-columns:60px 1fr 22px;gap:10px}
+      .unit-option-thumb{width:60px;height:52px}
+      .unit-option-title,.unit-option-spec{white-space:normal}
+      .step-head{flex-direction:column;align-items:flex-start}
+      .closing{padding:72px 0}
       .footer-inner{align-items:flex-start;flex-direction:column}
       .floating{right:14px;bottom:14px;width:46px;height:46px}
     }
@@ -307,7 +322,7 @@
     <main style="max-width:760px;margin:40px auto;padding:24px;font-family:sans-serif;line-height:1.6">
       <h1>Aryaguna Land — Developer Real Estate &amp; Hunian Modern</h1>
       <p>Kenali Aryaguna Land (PT. Aryaguna Land Propertindo), developer real estate yang menghadirkan hunian klaster modern, properti komersial, dan kawasan terpadu dengan legalitas terjamin.</p>
-      <p>Pilihan pengembangan meliputi Hunian Klaster Eksklusif, Area Komersial &amp; Ruko, serta Estate Management. Aktifkan JavaScript untuk melihat daftar kawasan, spesifikasi tipe unit, dan formulir jadwal survey.</p>
+      <p>Pilihan pengembangan meliputi Hunian Klaster Eksklusif, Area Komersial &amp; Ruko, serta Estate Management. Aktifkan JavaScript untuk melihat daftar kawasan, spesifikasi tipe unit, dan formulir pemesanan langsung ke WhatsApp.</p>
     </main>
   </noscript>
   <script>
@@ -322,6 +337,8 @@
       const lines=(v)=>esc(v).replace(/\n/g,'<br>');
       const url=(v)=>esc(v||'#');
       const safeHref=(v)=>{const s=String(v||'').trim();if(!s)return '';return /^(#|\/|\.\/|\.\.\/|https?:\/\/|mailto:|tel:)/i.test(s)?s:''};
+      const normWa=(v)=>{let d=String(v||'').replace(/\D/g,'');if(!d)return '';if(d.startsWith('0'))d='62'+d.slice(1);return d};
+      const fmtDateId=(iso)=>{if(!iso||!/^\d{4}-\d{2}-\d{2}$/.test(iso))return iso||'';const [y,m,d]=iso.split('-').map(Number);try{return new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date(y,m-1,d))}catch(_){return iso}};
       const socialUrl=(v,base)=>{const s=String(v||'').trim();if(!s||s.startsWith('['))return '';if(/^https?:\/\//i.test(s))return s;const clean=s.replace(/^@/,'').replace(/^\/+/,'');if(/^(company|in|school)\//i.test(clean)&&base.includes('linkedin.com'))return 'https://www.linkedin.com/'+clean.split('/').map(encodeURIComponent).join('/');return base+clean.split('/').map(encodeURIComponent).join('/')};
       const hexToRgb=(h,fb='11,27,23')=>{let s=String(h||'').trim().replace(/^#/,'');if(/^[0-9a-f]{3}$/i.test(s))s=s.split('').map(c=>c+c).join('');if(!/^[0-9a-f]{6}$/i.test(s))return fb;return `${parseInt(s.slice(0,2),16)},${parseInt(s.slice(2,4),16)},${parseInt(s.slice(4,6),16)}`};
       const enabled=(key)=>C.sections?.[key]!==false;
@@ -331,6 +348,7 @@
         if(kind==='doc')return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>';
         return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg>';
       };
+      const waIcon='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>';
 
       const color=C.design?.colors||{};
       Object.entries({bg:color.background,surface:color.surface,dark:color.surfaceDark,deep:color.surfaceDeep,text:color.text,muted:color.muted,accent:color.accent,footer:color.footer,line:color.line}).forEach(([k,v])=>v&&document.documentElement.style.setProperty('--'+k,v));
@@ -385,7 +403,7 @@
       const heroShadeStyle=`background:linear-gradient(90deg,rgba(${heroRgb},${Math.min(.95,ov+.4).toFixed(2)}) 0%,rgba(${heroRgb},${Math.min(.88,ov+.18).toFixed(2)}) 46%,rgba(${heroRgb},${Math.max(.14,ov-.28).toFixed(2)}) 100%),linear-gradient(0deg,rgba(${heroRgb},${Math.min(.88,ov+.22).toFixed(2)}),transparent 42%)`;
 
       const contact=C.contact||{};
-      const waDigits=String(contact.whatsapp||'').replace(/\D/g,'');
+      const waDigits=normWa(contact.whatsapp);
       const makeWa=(msg)=>waDigits?`https://wa.me/${waDigits}${msg?`?text=${encodeURIComponent(msg)}`:''}`:'#kontak';
       const waHref=makeWa(String(contact.whatsappMessage||'').trim());
       const menuOpenLabel=C.labels?.menuOpen||'Buka navigasi';
@@ -393,19 +411,25 @@
       const nav=(C.header?.navigation||[]).filter(n=>n.enabled!==false).map(n=>`<a href="${url(safeHref(n.href))}">${esc(n.label)}</a>`).join('');
       const stats=(C.intro?.stats||[]).map(s=>`<div class="stat-card"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join('');
       const services=(C.services?.items||[]).map(s=>`<article class="service-card reveal"><div class="service-image">${image(s.image,s.imageAlt)}</div><div class="service-body"><span class="service-number">${esc(s.number)}</span><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p></div></article>`).join('');
-      const quickTiles=(C.quickActions?.items||[]).map(q=>`<a class="quick-tile" href="${url(makeWa(q.message))}" ${waDigits?'target="_blank" rel="noopener"':''}><span class="quick-icon">${iconSvg(q.icon)}</span><strong>${esc(q.title)}</strong><small>${esc(q.subtitle)}</small></a>`).join('');
-      const projects=(C.projects?.items||[]).map(p=>{
-        const unitLink=p.waMessage?makeWa(p.waMessage):(waDigits?makeWa(`Halo, saya ingin bertanya tentang ${p.title}`):'#kontak');
-        const ext=waDigits?' target="_blank" rel="noopener"':'';
-        return `<article class="project-card reveal"><div class="project-thumb">${p.status?`<span class="project-status">${esc(p.status)}</span>`:''}${image(p.image,p.imageAlt)}</div><div class="project-body"><div class="project-meta">${esc(p.category)} &nbsp;/&nbsp; ${esc(p.location)} &nbsp;/&nbsp; ${esc(p.year)}</div><h3>${esc(p.title)}</h3>${p.specs?`<div class="project-specs">${esc(p.specs)}</div>`:''}<p>${esc(p.description)}</p><div class="project-foot"><div class="project-price"><small>Estimasi Harga</small><strong>${esc(p.price||'Hubungi Kami')}</strong></div><a class="unit-btn" href="${url(unitLink)}"${ext}>${esc(C.labels?.unitCta||'Tanya Unit Ini')} <span class="arrow">↗</span></a></div></div></article>`;
-      }).join('');
+
+      const fCfg=contact.formFields||{};
+      const purposes=Array.isArray(fCfg.purposes)&&fCfg.purposes.length?fCfg.purposes:['Jadwal Survey & Rumah Contoh','E-Brochure, Siteplan & Pricelist','Simulasi KPR & Promo Cicilan','Booking / Cek Ketersediaan Unit'];
+      const paymentOptions=Array.isArray(fCfg.paymentOptions)&&fCfg.paymentOptions.length?fCfg.paymentOptions:['KPR Bank','Tunai Bertahap (Cicil Developer)','Tunai Keras (Cash)','Masih Konsultasi'];
+      const visitSessions=Array.isArray(fCfg.visitSessions)&&fCfg.visitSessions.length?fCfg.visitSessions:['Fleksibel','Pagi (09.00 – 12.00 WIB)','Siang (12.00 – 15.00 WIB)','Sore (15.00 – 17.00 WIB)'];
+      const unitItems=Array.isArray(C.projects?.items)?C.projects.items:[];
+
+      const quickTiles=(C.quickActions?.items||[]).map(q=>`<button type="button" class="quick-tile" data-pick-purpose="${esc(q.purposeValue||'')}"><span class="quick-icon">${iconSvg(q.icon)}</span><strong>${esc(q.title)}</strong><small>${esc(q.subtitle)}</small></button>`).join('');
+      const projects=unitItems.map((p,idx)=>`<article class="project-card reveal"><div class="project-thumb">${p.status?`<span class="project-status">${esc(p.status)}</span>`:''}${image(p.image,p.imageAlt)}</div><div class="project-body"><div class="project-meta">${esc(p.category)} &nbsp;/&nbsp; ${esc(p.location)} &nbsp;/&nbsp; ${esc(p.year)}</div><h3>${esc(p.title)}</h3>${p.specs?`<div class="project-specs">${esc(p.specs)}</div>`:''}<p>${esc(p.description)}</p><div class="project-foot"><div class="project-price"><small>Estimasi Harga</small><strong>${esc(p.price||'Hubungi Kami')}</strong></div><button type="button" class="unit-btn" data-select-unit="${idx}">${esc(C.labels?.unitCta||'Pilih Unit Ini')} <span class="arrow">↓</span></button></div></div></article>`).join('');
+
       const allowedLayouts=['grid-2','grid-3','featured','list'];
       const projLayout=allowedLayouts.includes(C.projects?.layout)?C.projects.layout:'grid-2';
       const values=(C.values?.items||[]).map(v=>`<article class="value-card reveal"><span>${esc(v.number)}</span><h3>${esc(v.title)}</h3><p>${esc(v.description)}</p></article>`).join('');
-      const contactItem=(label,value,href)=>value?`<div class="contact-item"><span>${esc(label)}</span>${href?`<a href="${url(href)}" target="_blank" rel="noopener">${esc(value)}</a>`:`<strong>${esc(value)}</strong>`}</div>`:'';
+
+      const infoCard=(label,value,href,extra='')=>(value||extra)?`<div class="contact-info-card"><span>${esc(label)}</span>${value?(href?`<a href="${url(href)}"${/^https?:\/\//i.test(href)?' target="_blank" rel="noopener"':''}>${esc(value)}</a>`:`<strong>${esc(value)}</strong>`):''}${extra}</div>`:'';
       const igHref=socialUrl(contact.instagram,'https://instagram.com/');
       const liBase=contact.linkedinType==='personal'?'https://www.linkedin.com/in/':'https://www.linkedin.com/company/';
       const liHref=socialUrl(contact.linkedin,liBase);
+      const mapsLinkHtml=safeHref(contact.mapsUrl)?`<a class="maps-link" href="${url(safeHref(contact.mapsUrl))}" target="_blank" rel="noopener">${esc(C.labels?.mapsCta||'Buka lokasi di Google Maps')} ↗</a>`:'';
       const logo=C.site?.logo?`<img class="logo-image" src="${url(C.site.logo)}" alt="${esc(C.site.logoAlt||C.site.name)}" loading="eager" decoding="sync" onerror="this.parentElement.classList.remove('has-logo');this.parentElement.textContent=this.parentElement.dataset.fallback">`:'';
       const showRibbon=C.demo?.showRibbon===true;
       const ribbonText=C.demo?.ribbonText||'demo website by ZIGFT studio';
@@ -415,9 +439,81 @@
       const homeHref=safeHref(C.header?.homeHref)||'#beranda';
       const heroId=homeHref.startsWith('#')&&homeHref.length>1?homeHref.slice(1):'beranda';
       const topTarget=enabled('hero')&&C.hero?.enabled!==false?homeHref:'#app';
-      const fCfg=contact.formFields||{};
       const formEndpoint=/^https?:\/\//i.test(String(contact.formEndpoint||'').trim())?String(contact.formEndpoint).trim():'';
-      const contactActionHtml=contact.formEnabled===true?`${contact.formNote?`<p>${esc(contact.formNote)}</p>`:''}<form class="contact-form" id="contactForm" ${formEndpoint?`action="${url(formEndpoint)}" method="POST"`:''}><label><span>${esc(fCfg.nameLabel||'Nama Lengkap')}</span><input type="text" name="name" required placeholder="${esc(fCfg.namePlaceholder||'Nama Anda')}"></label><label><span>${esc(fCfg.companyLabel||'Proyek / Tipe Diminati')}</span><input type="text" name="company" placeholder="${esc(fCfg.companyPlaceholder||'Opsional')}"></label><label><span>${esc(fCfg.messageLabel||'Pesan / Rencana Pembayaran')}</span><textarea name="message" rows="3" required placeholder="${esc(fCfg.messagePlaceholder||'Kebutuhan hunian atau jadwal survey')}"></textarea></label><input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"><button class="btn" type="submit">${esc(fCfg.submitLabel||'Kirim Permintaan')} <span class="arrow">↗</span></button><p class="form-status" id="formStatus" role="status" aria-live="polite"></p></form>`:`<p>${esc(contact.formNote||'Hubungi tim kami untuk informasi unit dan harga terbaru.')}</p>${waDigits?`<a class="btn" href="${url(waHref)}" target="_blank" rel="noopener">${esc(C.labels?.whatsappCta||'Hubungi via WhatsApp')} ↗</a>`:''}`;
+
+      const unitSelectorHtml=unitItems.map((p,idx)=>`<label class="unit-option" data-unit-card="${idx}"><input type="checkbox" name="units" value="${idx}"><div class="unit-option-thumb">${image(p.image,p.imageAlt||p.title)}</div><div class="unit-option-info"><div class="unit-option-top">${p.status?`<span class="unit-mini-status">${esc(p.status)}</span>`:''}<span class="unit-mini-loc">${esc(p.location||'')}</span></div><div class="unit-option-title">${esc(p.title)}</div>${p.specs?`<div class="unit-option-spec">${esc(p.specs)}</div>`:''}<div class="unit-option-price">${esc(p.price||'Hubungi Kami')}</div></div><span class="unit-check" aria-hidden="true">✓</span></label>`).join('');
+      const otherUnitHtml=`<label class="unit-option unit-option-other" data-unit-card="other"><input type="checkbox" name="units" value="__OTHER__"><div class="unit-option-info"><div class="unit-option-title">${esc(fCfg.otherUnitLabel||'Belum yakin — minta rekomendasi sesuai budget')}</div></div><span class="unit-check" aria-hidden="true">✓</span></label>`;
+      const purposePillsHtml=purposes.map((p,i)=>`<label class="purpose-pill${i===0?' is-active':''}"><input type="radio" name="purpose" value="${esc(p)}"${i===0?' checked':''}><span>${esc(p)}</span></label>`).join('');
+      const paymentOptionsHtml=paymentOptions.map(p=>`<option value="${esc(p)}">${esc(p)}</option>`).join('');
+      const visitSessionsHtml=visitSessions.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('');
+
+      const bookingCardHtml=contact.formEnabled!==false?`
+        <div class="booking-card reveal" id="bookingCard">
+          <form class="booking-form-grid" id="contactForm"${formEndpoint?` action="${url(formEndpoint)}" method="POST"`:''}>
+            <div class="booking-col booking-col-units">
+              <div class="step-head">
+                <div>
+                  <h3>${esc(fCfg.step1Title||'1. Pilih Kawasan / Tipe Unit')}</h3>
+                  <p>${esc(fCfg.step1Hint||'Bisa pilih lebih dari satu unit sekaligus.')}</p>
+                </div>
+                <span class="selected-count" id="selectedCount">0 dipilih</span>
+              </div>
+              <div class="unit-selector-list" id="unitSelectorList">${unitSelectorHtml}${otherUnitHtml}</div>
+            </div>
+            <div class="booking-col">
+              <div class="step-head">
+                <div>
+                  <h3>${esc(fCfg.step2Title||'2. Data Anda & Kebutuhan')}</h3>
+                  <p>${esc(contact.formNote||'Data Anda diformat rapi otomatis menjadi pesan WhatsApp.')}</p>
+                </div>
+              </div>
+              <div class="booking-fields">
+                <div class="field-group">
+                  <span class="field-label">${esc(fCfg.purposeLabel||'Keperluan')}</span>
+                  <div class="purpose-pills" id="purposePills">${purposePillsHtml}</div>
+                </div>
+                <div class="field-row-2">
+                  <label class="field-group">
+                    <span class="field-label">${esc(fCfg.nameLabel||'Nama Lengkap')}</span>
+                    <input type="text" name="name" id="buyerName" required placeholder="${esc(fCfg.namePlaceholder||'Nama Anda')}">
+                  </label>
+                  <label class="field-group">
+                    <span class="field-label">${esc(fCfg.phoneLabel||'No. WhatsApp / HP')}</span>
+                    <input type="tel" name="phone" id="buyerPhone" required placeholder="${esc(fCfg.phonePlaceholder||'0812 3456 7890')}">
+                  </label>
+                </div>
+                <label class="field-group">
+                  <span class="field-label">${esc(fCfg.paymentLabel||'Rencana Pembayaran')}</span>
+                  <select name="payment" id="paymentScheme">${paymentOptionsHtml}</select>
+                </label>
+                <div class="field-row-2">
+                  <label class="field-group">
+                    <span class="field-label">${esc(fCfg.dateLabel||'Rencana Tanggal Survey (Opsional)')}</span>
+                    <input type="date" name="surveyDate" id="surveyDate">
+                  </label>
+                  <label class="field-group">
+                    <span class="field-label">${esc(fCfg.sessionLabel||'Sesi Kunjungan')}</span>
+                    <select name="visitSession" id="visitSession">${visitSessionsHtml}</select>
+                  </label>
+                </div>
+                <label class="field-group">
+                  <span class="field-label">${esc(fCfg.messageLabel||'Catatan Tambahan (Opsional)')}</span>
+                  <textarea name="message" id="buyerNote" rows="2" placeholder="${esc(fCfg.messagePlaceholder||'Budget, kebutuhan ruang, atau pertanyaan lain')}"></textarea>
+                </label>
+                <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                <button class="btn booking-submit" type="submit">${waIcon} ${esc(fCfg.submitLabel||'Kirim Form ke WhatsApp')} <span class="arrow">↗</span></button>
+                <p class="booking-helper">${esc(fCfg.submitHelper||'Otomatis membuka WhatsApp dengan ringkasan pilihan unit Anda.')}</p>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </form>
+        </div>`:`
+        <div class="booking-card reveal" style="padding:36px;text-align:center">
+          <div class="eyebrow" style="justify-content:center">${esc(C.labels?.contactEyebrow||'HUBUNGI KAMI')}</div>
+          <h3 style="font:600 32px var(--heading);margin:14px 0 10px">${esc(C.labels?.contactPanelTitle||'Konsultasi & Jadwal Survey')}</h3>
+          <p style="color:rgba(247,245,240,.75);max-width:520px;margin:0 auto 20px">${esc(contact.formNote||'Hubungi tim kami untuk informasi unit dan harga terbaru.')}</p>
+          ${waDigits?`<a class="btn" href="${url(waHref)}" target="_blank" rel="noopener">${waIcon} ${esc(C.labels?.whatsappCta||'Hubungi via WhatsApp')} ↗</a>`:''}
+        </div>`;
 
       const sectionMap={
         hero:enabled('hero')&&C.hero?.enabled!==false?`<section class="hero" id="${esc(heroId)}">${image(C.hero.image,C.hero.imageAlt,'hero-photo',true)}<div class="hero-shade" style="${heroShadeStyle}"></div><div class="container"><div class="hero-grid"><div class="hero-content"><div class="eyebrow">${esc(C.hero.eyebrow)}</div><h1>${lines(C.hero.title)}</h1><p>${esc(C.hero.description)}</p><div class="hero-actions"><a class="btn" href="${url(safeHref(C.hero.primaryCta?.href))}">${esc(C.hero.primaryCta?.label)} <span class="arrow">↗</span></a><a class="btn btn-outline" href="${url(safeHref(C.hero.secondaryCta?.href))}">${esc(C.hero.secondaryCta?.label)}</a></div><div class="hero-bottom"><span>${esc(C.hero.bottomLabel)}</span><span>${esc(scrollLabel)}</span></div></div>${C.hero?.badgeValue?`<div class="hero-badge"><span>${esc(C.hero.badgeLabel||'LEGALITAS')}</span><strong>${esc(C.hero.badgeValue)}</strong></div>`:''}</div></div></section>`:'',
@@ -427,8 +523,8 @@
         quickActions:enabled('quickActions')&&C.quickActions?.enabled!==false&&quickTiles?`<section class="quick-section"><div class="container quick-grid reveal"><div class="quick-copy"><div class="eyebrow">${esc(C.quickActions.eyebrow)}</div><h2>${esc(C.quickActions.title)}</h2><p>${esc(C.quickActions.description)}</p></div><div class="quick-cards">${quickTiles}</div></div></section>`:'',
         projects:enabled('projects')&&C.projects?.enabled!==false?`<section class="section projects" id="proyek"><div class="container"><div class="section-heading reveal"><div class="eyebrow">${esc(C.projects.eyebrow)}</div><h2>${esc(C.projects.title)}</h2><p>${esc(C.projects.description)}</p></div><div class="project-grid layout-${projLayout}">${projects}</div></div></section>`:'',
         values:enabled('values')&&C.values?.enabled!==false?`<section class="section values" id="keunggulan"><div class="container"><div class="section-heading center reveal"><div class="eyebrow">${esc(C.values.eyebrow)}</div><h2>${esc(C.values.title)}</h2><p>${esc(C.values.description)}</p></div><div class="values-grid">${values}</div></div></section>`:'',
-        closing:enabled('closing')&&C.closing?.enabled!==false?`<section class="closing">${image(C.closing.image,C.closing.imageAlt,'closing-bg')}<div class="container reveal"><div class="eyebrow">${esc(C.closing.eyebrow)}</div><h2>${esc(C.closing.title)}</h2><p>${esc(C.closing.description)}</p><a class="btn" href="${url(safeHref(C.closing.ctaHref))}">${esc(C.closing.ctaLabel)} <span class="arrow">↗</span></a></div></section>`:'',
-        contact:enabled('contact')&&contact.enabled!==false?`<section class="section contact" id="kontak"><div class="container contact-grid"><div class="reveal"><div class="eyebrow">${esc(contact.eyebrow)}</div><h2>${esc(contact.title)}</h2><p class="contact-lead">${esc(contact.description)}</p><div class="contact-list">${contactItem(C.labels?.contactCompany||'Pengembang',contact.companyName||C.site.legalName||C.site.name)}${contactItem(C.labels?.contactAddress||'Marketing Gallery',contact.address)}${contactItem(C.labels?.contactHours||'Jam Operasional',contact.hours)}${contactItem(C.labels?.contactPhone||'Telepon',contact.phone,contact.phone?.startsWith('[')?'':(contact.phone?`tel:${contact.phone.replace(/[^+\d]/g,'')}`:''))}${contactItem(C.labels?.contactEmail||'Email',contact.email,contact.email?.startsWith('[')?'':(contact.email?`mailto:${contact.email}`:''))}${igHref?contactItem(C.labels?.contactInstagram||'Instagram',contact.instagram,igHref):''}${liHref?contactItem(C.labels?.contactLinkedin||'LinkedIn',contact.linkedin,liHref):''}</div></div><aside class="contact-panel reveal"><div class="eyebrow">${esc(C.labels?.contactEyebrow||'INQUIRY & SURVEY')}</div><h3>${esc(C.labels?.contactPanelTitle||'Dapatkan pricelist atau atur kunjungan lokasi.')}</h3>${contactActionHtml}${safeHref(contact.mapsUrl)?`<a class="maps-link" href="${url(safeHref(contact.mapsUrl))}" target="_blank" rel="noopener">${esc(C.labels?.mapsCta||'Buka lokasi di Google Maps')} ↗</a>`:''}</aside></div></section>`:''
+        closing:enabled('closing')&&C.closing?.enabled!==false?`<section class="closing">${image(C.closing.image,C.closing.imageAlt,'closing-bg')}<div class="container reveal"><div class="eyebrow">${esc(C.closing.eyebrow)}</div><h2>${esc(C.closing.title)}</h2><p>${esc(C.closing.description)}</p><a class="btn" href="${url(safeHref(C.closing.ctaHref))}">${esc(C.closing.ctaLabel)} <span class="arrow">↓</span></a></div></section>`:'',
+        contact:enabled('contact')&&contact.enabled!==false?`<section class="section contact" id="kontak"><div class="container"><div class="section-heading center reveal"><div class="eyebrow">${esc(contact.eyebrow)}</div><h2>${esc(contact.title)}</h2><p>${esc(contact.description)}</p></div>${bookingCardHtml}<div class="contact-info-grid reveal">${infoCard(C.labels?.contactAddress||'Marketing Gallery',contact.address,'',mapsLinkHtml)}${infoCard(C.labels?.contactHours||'Jam Operasional',contact.hours)}${infoCard(C.labels?.contactPhone||'Telepon / WhatsApp',contact.phone,contact.phone?.startsWith('[')?'':(contact.phone?`tel:${contact.phone.replace(/[^+\d]/g,'')}`:''),waDigits?`<a class="maps-link" href="${url(waHref)}" target="_blank" rel="noopener">Chat langsung ↗</a>`:'')}${infoCard(C.labels?.contactEmail||'Email & Sosial Media',contact.email,contact.email?.startsWith('[')?'':(contact.email?`mailto:${contact.email}`:''),`${igHref?`<a class="maps-link" href="${url(igHref)}" target="_blank" rel="noopener">IG: ${esc(contact.instagram)} ↗</a>`:''}${liHref?`<a class="maps-link" href="${url(liHref)}" target="_blank" rel="noopener">LinkedIn ↗</a>`:''}`)}</div></div></section>`:''
       };
       const defaultOrder=['hero','stats','intro','services','quickActions','projects','values','closing','contact'];
       const order=Array.isArray(C.sectionOrder)&&C.sectionOrder.length?C.sectionOrder:defaultOrder;
@@ -440,42 +536,175 @@
       <header class="header"><div class="container header-inner"><a class="brand" href="${url(topTarget)}" aria-label="${esc(C.site.name)}" title="${esc(C.site?.tagline||C.site.name)}"><span class="brand-mark${logo?' has-logo':''}" data-fallback="${esc(C.site?.shortName||'AGL')}">${logo||esc(C.site?.shortName||'AGL')}</span><span class="brand-copy"><span class="brand-name">${esc(C.site.name)}</span><span class="brand-sub">${esc(C.labels?.brandSubtitle||C.header?.eyebrow||'REAL ESTATE DEVELOPER')}</span></span></a><nav class="nav" id="mainNav">${nav}</nav><a class="header-cta" href="${url(safeHref(C.header?.ctaHref))}">${esc(C.header?.ctaLabel)} <span class="arrow">↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="${esc(menuOpenLabel)}" aria-expanded="false"><span></span><span></span></button></div></header>
       <main>${mainSections}</main>
       ${enabled('footer')?`<footer class="footer"><div class="container footer-inner"><small>${[esc(C.footer?.copyright||''),C.site?.tagline?esc(C.site.tagline):''].filter(Boolean).join('<br>')}</small>${footerCredit?`<small>${esc(footerCredit)}</small>`:''}<a class="to-top" href="${url(topTarget)}">↑ &nbsp; ${esc(backToTopLabel)}</a></div></footer>`:''}
-      ${C.design?.showFloatingContact&&waDigits?`<a class="floating" href="${url(waHref)}" aria-label="${esc(C.labels?.floatingAriaLabel||'Hubungi via WhatsApp')}" target="_blank" rel="noopener"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>`:''}`;
+      ${C.design?.showFloatingContact&&waDigits?`<a class="floating" href="${url(waHref)}" aria-label="${esc(C.labels?.floatingAriaLabel||'Hubungi via WhatsApp')}" target="_blank" rel="noopener">${waIcon.replace('width="18" height="18"','width="23" height="23"')}</a>`:''}`;
 
       const toggle=$('#menuToggle'),menu=$('#mainNav');
       toggle?.addEventListener('click',()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?menuCloseLabel:menuOpenLabel)});
       menu?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');toggle?.setAttribute('aria-expanded','false');toggle?.setAttribute('aria-label',menuOpenLabel)}));
 
-      const cForm=$('#contactForm'),fStatus=$('#formStatus');
+      const cForm=$('#contactForm'),fStatus=$('#formStatus'),countBadge=$('#selectedCount'),bookingCard=$('#bookingCard');
+      const syncUnitUI=()=>{
+        const checks=cForm?[...cForm.querySelectorAll('input[name="units"]')]:[];
+        let selected=0;
+        checks.forEach(ch=>{
+          const card=ch.closest('.unit-option');
+          card?.classList.toggle('is-selected',ch.checked);
+          if(ch.checked)selected++;
+        });
+        const otherCh=checks.find(ch=>ch.value==='__OTHER__');
+        if(countBadge){
+          countBadge.textContent=otherCh?.checked?'Minta rekomendasi':`${selected} unit dipilih`;
+        }
+      };
+      const syncPurposeUI=()=>{
+        if(!cForm)return;
+        cForm.querySelectorAll('input[name="purpose"]').forEach(r=>{
+          r.closest('.purpose-pill')?.classList.toggle('is-active',r.checked);
+        });
+      };
+      const pulseBooking=()=>{
+        if(!bookingCard)return;
+        bookingCard.classList.remove('is-pulse');
+        void bookingCard.offsetWidth;
+        bookingCard.classList.add('is-pulse');
+      };
+      const scrollToForm=()=>{
+        const target=$('#kontak');
+        if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+        pulseBooking();
+      };
+
+      cForm?.querySelectorAll('input[name="units"]').forEach(ch=>{
+        ch.addEventListener('change',()=>{
+          const all=[...cForm.querySelectorAll('input[name="units"]')];
+          if(ch.value==='__OTHER__'&&ch.checked){
+            all.forEach(o=>{if(o!==ch)o.checked=false});
+          }else if(ch.value!=='__OTHER__'&&ch.checked){
+            const other=all.find(o=>o.value==='__OTHER__');
+            if(other)other.checked=false;
+          }
+          syncUnitUI();
+        });
+      });
+      cForm?.querySelectorAll('input[name="purpose"]').forEach(r=>r.addEventListener('change',syncPurposeUI));
+
+      document.querySelectorAll('[data-select-unit]').forEach(btn=>{
+        btn.addEventListener('click',()=>{
+          const idx=btn.getAttribute('data-select-unit');
+          if(cForm){
+            cForm.querySelectorAll('input[name="units"]').forEach(ch=>{
+              ch.checked=(ch.value===idx);
+            });
+            syncUnitUI();
+            const nameEl=$('#buyerName');
+            scrollToForm();
+            setTimeout(()=>nameEl?.focus({preventScroll:true}),550);
+          }else{
+            scrollToForm();
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-pick-purpose]').forEach(btn=>{
+        btn.addEventListener('click',()=>{
+          const pVal=btn.getAttribute('data-pick-purpose');
+          if(cForm&&pVal){
+            const match=[...cForm.querySelectorAll('input[name="purpose"]')].find(r=>r.value===pVal);
+            if(match){match.checked=true;syncPurposeUI()}
+          }
+          scrollToForm();
+        });
+      });
+
+      const dateInput=$('#surveyDate');
+      if(dateInput){
+        const now=new Date();
+        const pad=(n)=>String(n).padStart(2,'0');
+        dateInput.min=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+      }
+
       cForm?.addEventListener('submit',async(e)=>{
         e.preventDefault();
         if(cForm.elements._gotcha?.value)return;
         const fd=new FormData(cForm);
         const name=String(fd.get('name')||'').trim();
-        const interest=String(fd.get('company')||'').trim();
+        const phone=String(fd.get('phone')||'').trim();
+        const purpose=String(fd.get('purpose')||purposes[0]||'Konsultasi Properti').trim();
+        const payment=String(fd.get('payment')||'').trim();
+        const surveyDate=String(fd.get('surveyDate')||'').trim();
+        const visitSession=String(fd.get('visitSession')||'').trim();
         const message=String(fd.get('message')||'').trim();
+        const pickedVals=fd.getAll('units').map(String);
+
+        const unitLines=[];
+        let pickedSummary=[];
+        if(pickedVals.includes('__OTHER__')){
+          unitLines.push('• Pilihan Unit: Belum yakin (minta rekomendasi sesuai budget)');
+          pickedSummary.push('Belum yakin (minta rekomendasi)');
+        }else if(pickedVals.length){
+          pickedVals.forEach(v=>{
+            const p=unitItems[Number(v)];
+            if(p){
+              const parts=[p.title,p.location?`(${p.location})`:'',p.specs?`— ${p.specs}`:'',p.price?`| ${p.price}`:''].filter(Boolean).join(' ');
+              unitLines.push(`• ${parts}`);
+              pickedSummary.push(p.title);
+            }
+          });
+        }else{
+          unitLines.push('• Pilihan Unit: Belum dipilih (ingin konsultasi umum)');
+          pickedSummary.push('Konsultasi umum');
+        }
+
         if(formEndpoint){
+          fd.append('selected_units',pickedSummary.join(', '));
           const btn=cForm.querySelector('button[type="submit"]');
           if(btn)btn.disabled=true;
           if(fStatus)fStatus.textContent=fCfg.sendingText||'Mengirim…';
           try{
             const res=await fetch(formEndpoint,{method:'POST',body:fd,headers:{'Accept':'application/json'}});
             if(!res.ok)throw new Error('HTTP '+res.status);
-            cForm.reset();
+            cForm.reset();syncUnitUI();syncPurposeUI();
             if(fStatus)fStatus.textContent=fCfg.successText||'Permintaan terkirim. Tim kami akan segera menghubungi Anda.';
           }catch(_){
             if(fStatus)fStatus.textContent=fCfg.errorText||'Permintaan belum terkirim. Silakan coba lagi atau hubungi lewat WhatsApp.';
           }finally{if(btn)btn.disabled=false}
           return;
         }
-        const text=`Halo ${C.site?.name||''}, saya ${name}${interest?` (minat: ${interest})`:''}.\n\n${message}`;
+
+        const sections=[
+          `Halo *${C.site?.name||'Tim Marketing'}*, saya mengisi formulir dari website dan ingin berkonsultasi:`,
+          '',
+          '*DATA CALON PEMBELI*',
+          `• Nama: ${name}`,
+          `• No. WA/HP: ${phone}`,
+          `• Keperluan: ${purpose}`,
+          '',
+          '*PILIHAN PROPERTI*',
+          ...unitLines,
+          `• Rencana Pembayaran: ${payment||'-'}`
+        ];
+        if(surveyDate){
+          sections.push(`• Rencana Survey: ${fmtDateId(surveyDate)}${visitSession?` (${visitSession})`:''}`);
+        }else if(visitSession&&visitSession!=='Fleksibel'){
+          sections.push(`• Preferensi Waktu: ${visitSession}`);
+        }
+        if(message){
+          sections.push('','*CATATAN TAMBAHAN*',message);
+        }
+        const waText=sections.join('\n');
+
         if(waDigits){
-          window.open(`https://wa.me/${waDigits}?text=${encodeURIComponent(text)}`,'_blank','noopener');
-          if(fStatus)fStatus.textContent=fCfg.waSuccessText||'Membuka WhatsApp dengan pesan Anda…';
+          const waLink=`https://wa.me/${waDigits}?text=${encodeURIComponent(waText)}`;
+          window.open(waLink,'_blank','noopener');
+          if(fStatus){
+            fStatus.innerHTML=`${esc(fCfg.waSuccessText||'Format pesan siap & membuka WhatsApp…')}<br><a href="${url(waLink)}" target="_blank" rel="noopener">Klik di sini jika WhatsApp belum terbuka ↗</a>`;
+          }
         }else if(contact.email&&!contact.email.startsWith('[')){
-          location.href=`mailto:${contact.email}?subject=${encodeURIComponent('Inquiry Properti - '+(interest||name))}&body=${encodeURIComponent(text)}`;
+          const mailLink=`mailto:${contact.email}?subject=${encodeURIComponent('Inquiry Properti - '+name)}&body=${encodeURIComponent(waText.replace(/\*/g,''))}`;
+          location.href=mailLink;
+          if(fStatus)fStatus.textContent='Membuka aplikasi email Anda…';
         }else if(fStatus){
-          fStatus.textContent=fCfg.errorText||'Tujuan pengiriman belum dikonfigurasi.';
+          fStatus.textContent=fCfg.errorText||'Nomor WhatsApp tujuan belum diisi di clientConfig.json.';
         }
       });
 
