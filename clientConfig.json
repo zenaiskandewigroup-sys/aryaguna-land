@@ -1,0 +1,395 @@
+{
+  "site": {
+    "name": "Aryaguna Land",
+    "legalName": "PT. Aryaguna Land Propertindo",
+    "shortName": "AGL",
+    "tagline": "Merancang Ruang Hidup. Membangun Nilai Masa Depan.",
+    "description": "Aryaguna Land — developer real estate, hunian klaster modern, dan kawasan komersial terpadu.",
+    "language": "id-ID",
+    "baseUrl": "https://aryaguna-land.vercel.app",
+    "favicon": "gambar/logo.png",
+    "logo": "gambar/logo.png",
+    "logoAlt": "Logo Aryaguna Land",
+    "themeColor": "#0F2922"
+  },
+  "seo": {
+    "title": "Aryaguna Land | Developer Real Estate & Hunian Modern",
+    "description": "Kenali Aryaguna Land, developer real estate yang menghadirkan hunian klaster modern, properti komersial, dan kawasan terpadu dengan legalitas terjamin.",
+    "keywords": [
+      "Aryaguna Land",
+      "developer real estate",
+      "developer perumahan",
+      "hunian klaster modern",
+      "rumah siap huni",
+      "properti komersial",
+      "investasi properti"
+    ],
+    "author": "PT. Aryaguna Land Propertindo",
+    "robots": "index, follow",
+    "ogImage": "gambar/og-image.jpg",
+    "twitterCard": "summary_large_image",
+    "canonical": "https://aryaguna-land.vercel.app/"
+  },
+  "design": {
+    "colors": {
+      "background": "#F7F5F0",
+      "surface": "#FFFFFF",
+      "surfaceDark": "#0F2922",
+      "surfaceDeep": "#0B1B17",
+      "text": "#1D2421",
+      "muted": "#66706B",
+      "accent": "#C6A25E",
+      "accentDark": "#A88442",
+      "line": "#E5E1D8",
+      "footer": "#091613"
+    },
+    "fontHeading": "Cormorant Garamond",
+    "fontHeadingWeights": "500;600;700",
+    "fontBody": "Plus Jakarta Sans",
+    "fontBodyWeights": "400;500;600;700;800",
+    "loadGoogleFonts": true,
+    "fontsUrl": "",
+    "radius": "6px",
+    "showAnnouncementBar": true,
+    "announcementText": "MARKETING GALLERY: SENIN – MINGGU, 09.00 – 17.00 WIB",
+    "showFloatingContact": true,
+    "enableAnimations": true
+  },
+  "header": {
+    "homeHref": "#beranda",
+    "eyebrow": "REAL ESTATE DEVELOPER",
+    "ctaLabel": "Jadwal Survey",
+    "ctaHref": "#kontak",
+    "navigation": [
+      {
+        "label": "Beranda",
+        "href": "#beranda",
+        "enabled": true
+      },
+      {
+        "label": "Tentang",
+        "href": "#tentang",
+        "enabled": true
+      },
+      {
+        "label": "Lini Bisnis",
+        "href": "#layanan",
+        "enabled": true
+      },
+      {
+        "label": "Kawasan",
+        "href": "#proyek",
+        "enabled": true
+      },
+      {
+        "label": "Keunggulan",
+        "href": "#keunggulan",
+        "enabled": true
+      },
+      {
+        "label": "Kontak",
+        "href": "#kontak",
+        "enabled": true
+      }
+    ]
+  },
+  "hero": {
+    "enabled": true,
+    "eyebrow": "ARYAGUNA LAND  /  RESIDENTIAL & COMMERCIAL DEVELOPER",
+    "title": "Hunian Bernilai.\nKawasan Masa Depan.",
+    "description": "Menghadirkan pengembangan hunian klaster dan area komersial yang dirancang dengan tata ruang matang, lingkungan hijau, dan legalitas yang jelas.",
+    "primaryCta": {
+      "label": "Jelajahi Kawasan",
+      "href": "#proyek"
+    },
+    "secondaryCta": {
+      "label": "Unduh Pricelist",
+      "href": "#kontak"
+    },
+    "image": "gambar/hero.jpg",
+    "imageAlt": "Kawasan hunian klaster modern yang dikembangkan oleh Aryaguna Land",
+    "overlay": 0.5,
+    "sideNote": "LIVING WITH\nVALUE & TRUST",
+    "bottomLabel": "REAL ESTATE PORTFOLIO / 2026",
+    "overlayColor": "#0B1B17",
+    "badgeLabel": "SERTIFIKAT & LEGALITAS",
+    "badgeValue": "SHM & PBG Clear"
+  },
+  "intro": {
+    "enabled": true,
+    "eyebrow": "01 / TENTANG PENGEMBANG",
+    "title": "Lebih dari membangun rumah, kami menciptakan ekosistem hidup.",
+    "body": "PT. Aryaguna Land Propertindo merupakan pengembang properti yang berfokus pada kualitas tata kawasan, konektivitas lokasi, serta ketepatan serah terima unit. Setiap proyek dirancang untuk memberikan kenyamanan tinggal sekaligus potensi pertumbuhan nilai aset jangka panjang.",
+    "image": "gambar/tentang.jpg",
+    "imageAlt": "Arsitektur gerbang dan suasana lingkungan klaster Aryaguna Land",
+    "sideCaption": "Master-planned residential & commercial communities.",
+    "visionTitle": "Visi",
+    "visionText": "Menjadi pengembang properti terpercaya yang menghadirkan kawasan hunian modern, bernilai tinggi, dan berkelanjutan.",
+    "missionTitle": "Misi",
+    "missionText": "Menjaga transparansi legalitas, mengutamakan mutu konstruksi, dan memberikan layanan kepemilikan yang mudah.",
+    "stats": [
+      {
+        "value": "12+",
+        "label": "Tahun pengalaman properti"
+      },
+      {
+        "value": "1.450+",
+        "label": "Unit terbangun & serah terima"
+      },
+      {
+        "value": "8",
+        "label": "Kawasan hunian & komersial"
+      },
+      {
+        "value": "100%",
+        "label": "Komitmen legalitas SHM & PBG"
+      }
+    ],
+    "ctaLabel": "Pelajari Keunggulan Kami",
+    "ctaHref": "#keunggulan"
+  },
+  "services": {
+    "enabled": true,
+    "eyebrow": "02 / LINI PENGEMBANGAN",
+    "title": "Portofolio pengembangan untuk kebutuhan tinggal dan investasi.",
+    "description": "Menghadirkan beragam produk properti terkurasi di koridor pertumbuhan kota dengan dukungan fasilitas kawasan yang terencana.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Hunian Klaster Eksklusif",
+        "description": "Rumah tapak desain tropis modern dengan sistem satu gerbang, keamanan 24 jam, dan taman lingkungan yang asri.",
+        "image": "gambar/layanan-1.jpg",
+        "imageAlt": "Pengembangan hunian klaster eksklusif Aryaguna Land"
+      },
+      {
+        "number": "02",
+        "title": "Area Komersial & Ruko",
+        "description": "Unit ruko dan ruang usaha strategis di jalur utama kawasan untuk mendukung bisnis serta potensi sewa optimal.",
+        "image": "gambar/layanan-2.jpg",
+        "imageAlt": "Deretan ruko dan kawasan komersial modern"
+      },
+      {
+        "number": "03",
+        "title": "Estate Management",
+        "description": "Pengelolaan kawasan pasca serah terima mencakup perawatan lanskap, kebersihan lingkungan, utilitas, dan keamanan.",
+        "image": "gambar/layanan-3.jpg",
+        "imageAlt": "Pengelolaan lingkungan dan fasilitas taman terpadu"
+      }
+    ]
+  },
+  "quickActions": {
+    "enabled": true,
+    "eyebrow": "LAYANAN CEPAT",
+    "title": "Akses Mudah Kepemilikan Properti",
+    "description": "Dapatkan informasi ketersediaan unit, rincian cicilan, hingga jadwal kunjungan lokasi langsung bersama tim pemasaran.",
+    "items": [
+      {
+        "icon": "home",
+        "title": "Jadwal Survey",
+        "subtitle": "Kunjungi rumah contoh",
+        "message": "Halo Aryaguna Land, saya ingin menjadwalkan survey lokasi dan melihat rumah contoh."
+      },
+      {
+        "icon": "calc",
+        "title": "Simulasi KPR",
+        "subtitle": "DP ringan & tenor fleksibel",
+        "message": "Halo Aryaguna Land, boleh minta simulasi KPR dan informasi promo cicilan terbaru?"
+      },
+      {
+        "icon": "doc",
+        "title": "E-Brochure & Pricelist",
+        "subtitle": "Siteplan & daftar harga",
+        "message": "Halo Aryaguna Land, saya ingin meminta e-brochure, siteplan, dan pricelist terbaru."
+      }
+    ]
+  },
+  "projects": {
+    "enabled": true,
+    "eyebrow": "03 / KAWASAN & TIPE UNIT",
+    "title": "Pilihan proyek yang siap mewujudkan rencana Anda.",
+    "description": "Jelajahi proyek hunian dan komersial pilihan lengkap dengan informasi tipe unit, status ketersediaan, serta kisaran harga awal.",
+    "layout": "grid-2",
+    "overlayColor": "#0B1B17",
+    "items": [
+      {
+        "title": "The Verdant Cluster",
+        "status": "READY STOCK",
+        "category": "Hunian Tapak",
+        "location": "Bandung Timur",
+        "year": "2026",
+        "specs": "LB 85 / LT 105 m² • 3 KT • 2 KM",
+        "price": "Mulai Rp 1,18 M",
+        "image": "gambar/proyek-1.jpg",
+        "imageAlt": "Fasad rumah dua lantai di The Verdant Cluster",
+        "description": "Klaster privat 68 unit dengan jalur hijau tengah, jaringan listrik bawah tanah, dan akses 10 menit ke tol.",
+        "waMessage": "Halo Aryaguna Land, saya tertarik dengan info detail The Verdant Cluster (LB 85 / LT 105 m²)."
+      },
+      {
+        "title": "Aryaguna Park Residence",
+        "status": "TAHAP 2",
+        "category": "Hunian Keluarga",
+        "location": "Cibubur",
+        "year": "2026",
+        "specs": "LB 110 / LT 120 m² • 4 KT • 3 KM",
+        "price": "Mulai Rp 1,65 M",
+        "image": "gambar/proyek-2.jpg",
+        "imageAlt": "Rumah keluarga tropis modern Aryaguna Park Residence",
+        "description": "Hunian dua lantai berkonsep inner courtyard dengan clubhouse, jogging track, dan taman bermain anak.",
+        "waMessage": "Halo Aryaguna Land, saya ingin informasi pricelist dan unit Tahap 2 Aryaguna Park Residence."
+      },
+      {
+        "title": "Senja Boulevard Arcade",
+        "status": "PRE-LAUNCH",
+        "category": "Komersial & Ruko",
+        "location": "Serpong Utara",
+        "year": "2026",
+        "specs": "LB 160 / LT 75 m² • 3 Lantai • Parkir Luas",
+        "price": "Mulai Rp 2,35 M",
+        "image": "gambar/proyek-3.jpg",
+        "imageAlt": "Kawasan ruko modern tiga lantai Senja Boulevard Arcade",
+        "description": "Deretan ruko muka boulevard lebar 18 meter yang dikelilingi lebih dari 800 kepala keluarga aktif.",
+        "waMessage": "Halo Aryaguna Land, mohon informasi NUP dan siteplan untuk Senja Boulevard Arcade."
+      },
+      {
+        "title": "Teras Alam Hills",
+        "status": "LIMITED UNIT",
+        "category": "Villa Residence",
+        "location": "Sentul Selatan",
+        "year": "2025",
+        "specs": "LB 145 / LT 160 m² • 4 KT • 3 KM",
+        "price": "Mulai Rp 2,10 M",
+        "image": "gambar/proyek-4.jpg",
+        "imageAlt": "Hunian kontur hijau di Teras Alam Hills",
+        "description": "Hunian berudara sejuk di lahan berkontur dengan bukaan jendela lebar dan lanskap pegunungan.",
+        "waMessage": "Halo Aryaguna Land, apakah unit di Teras Alam Hills masih tersedia?"
+      }
+    ]
+  },
+  "values": {
+    "enabled": true,
+    "eyebrow": "04 / MENGAPA ARYAGUNA LAND",
+    "title": "Standar pengembangan yang memberi rasa tenang.",
+    "description": "Keputusan membeli properti adalah investasi besar. Empat pilar ini menjadi dasar di setiap proyek yang kami bangun.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Legalitas Aman & Terverifikasi",
+        "description": "Status sertifikat induk, pemecahan SHM, hingga perizinan PBG dikelola transparan sebelum serah terima."
+      },
+      {
+        "number": "02",
+        "title": "Lokasi Koridor Bertumbuh",
+        "description": "Dipilih berdasarkan akses transportasi, dekat fasilitas pendidikan, pusat kesehatan, dan area komersial."
+      },
+      {
+        "number": "03",
+        "title": "Kualitas Struktur & Finishing",
+        "description": "Pengawasan teknis berlapis dari tahap pondasi hingga finishing dengan garansi pemeliharaan unit."
+      },
+      {
+        "number": "04",
+        "title": "Skema Bayar Fleksibel",
+        "description": "Mendukung pembelian tunai keras, tunai bertahap ke pengembang, serta KPR melalui bank rekanan."
+      }
+    ]
+  },
+  "closing": {
+    "enabled": true,
+    "eyebrow": "KONSULTASI & SURVEI LOKASI",
+    "title": "Siap melihat langsung kawasan dan rumah contoh?",
+    "description": "Jadwalkan kunjungan privat di Marketing Gallery kami atau minta e-brochure lengkap untuk dipelajari bersama keluarga.",
+    "ctaLabel": "Atur Jadwal Kunjungan",
+    "ctaHref": "#kontak",
+    "image": "gambar/closing.jpg",
+    "imageAlt": "Suasana kawasan hunian modern pada waktu senja"
+  },
+  "contact": {
+    "enabled": true,
+    "eyebrow": "05 / HUBUNGI KAMI",
+    "title": "Marketing Gallery & Informasi Proyek.",
+    "description": "Tim konsultan properti kami siap membantu pertanyaan seputar ketersediaan unit, rincian harga, maupun proses KPR.",
+    "companyName": "PT. Aryaguna Land Propertindo",
+    "address": "Jl. Boulevard Utama No. 12, Marketing Gallery Aryaguna Land, Jakarta Selatan 12190",
+    "hours": "Senin – Minggu, 09.00 – 17.00 WIB",
+    "phone": "+62 21 0000 0000",
+    "email": "halo@aryagunaland.co.id",
+    "whatsapp": "6281200000000",
+    "whatsappMessage": "Halo Aryaguna Land, saya ingin berkonsultasi mengenai proyek dan ketersediaan unit.",
+    "instagram": "@aryagunaland.id",
+    "linkedin": "aryaguna-land",
+    "linkedinType": "company",
+    "mapsUrl": "https://maps.google.com/?q=Jakarta+Selatan",
+    "formEnabled": true,
+    "formEndpoint": "",
+    "formNote": "Isi data singkat di bawah ini untuk menerima pricelist, siteplan, atau undangan jadwal survey lokasi.",
+    "formFields": {
+      "nameLabel": "Nama Lengkap",
+      "namePlaceholder": "Nama Anda",
+      "companyLabel": "Proyek / Tipe Diminati",
+      "companyPlaceholder": "Contoh: The Verdant Cluster",
+      "messageLabel": "Pesan / Rencana Pembayaran",
+      "messagePlaceholder": "Contoh: Minta pricelist & jadwal survey akhir pekan",
+      "submitLabel": "Kirim Permintaan",
+      "sendingText": "Mengirim…",
+      "successText": "Permintaan terkirim. Tim kami akan segera menghubungi Anda.",
+      "errorText": "Permintaan belum terkirim. Silakan coba lagi atau hubungi lewat WhatsApp.",
+      "waSuccessText": "Membuka WhatsApp dengan pesan Anda…"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 PT. Aryaguna Land Propertindo. All rights reserved.",
+    "credit": "Website crafted by ZIGFT Studio.",
+    "backToTopLabel": "Kembali ke atas"
+  },
+  "sections": {
+    "announcement": true,
+    "hero": true,
+    "stats": true,
+    "intro": true,
+    "services": true,
+    "quickActions": true,
+    "projects": true,
+    "values": true,
+    "closing": true,
+    "contact": true,
+    "footer": true
+  },
+  "labels": {
+    "brandSubtitle": "REAL ESTATE DEVELOPER",
+    "announcementRight": "SHM & PBG CLEAR  •  EST. 2014",
+    "heroScroll": "GULIR KE BAWAH ↓",
+    "introImageFallback": "PROJECT SHOWCASE",
+    "unitCta": "Tanya Unit Ini",
+    "contactEyebrow": "INQUIRY & SURVEY",
+    "contactPanelTitle": "Dapatkan pricelist atau atur kunjungan lokasi.",
+    "contactCompany": "Pengembang",
+    "contactAddress": "Marketing Gallery",
+    "contactHours": "Jam Operasional",
+    "contactPhone": "Telepon",
+    "contactEmail": "Email",
+    "contactInstagram": "Instagram",
+    "contactLinkedin": "LinkedIn",
+    "whatsappCta": "Hubungi via WhatsApp",
+    "mapsCta": "Buka lokasi di Google Maps",
+    "menuOpen": "Buka navigasi",
+    "menuClose": "Tutup navigasi",
+    "floatingAriaLabel": "Hubungi Marketing via WhatsApp"
+  },
+  "demo": {
+    "showRibbon": true,
+    "ribbonText": "demo website by ZIGFT studio",
+    "background": "#0B1B17",
+    "textColor": "#F7F5F0"
+  },
+  "sectionOrder": [
+    "hero",
+    "stats",
+    "intro",
+    "services",
+    "quickActions",
+    "projects",
+    "values",
+    "closing",
+    "contact"
+  ]
+}
