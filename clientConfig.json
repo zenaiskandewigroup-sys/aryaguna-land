@@ -58,7 +58,7 @@
   "header": {
     "homeHref": "#beranda",
     "eyebrow": "REAL ESTATE DEVELOPER",
-    "ctaLabel": "Jadwal Survey",
+    "ctaLabel": "Form & Survey",
     "ctaHref": "#kontak",
     "navigation": [
       {
@@ -103,7 +103,7 @@
       "href": "#proyek"
     },
     "secondaryCta": {
-      "label": "Unduh Pricelist",
+      "label": "Isi Form & Pricelist",
       "href": "#kontak"
     },
     "image": "gambar/hero.jpg",
@@ -181,24 +181,27 @@
     "enabled": true,
     "eyebrow": "LAYANAN CEPAT",
     "title": "Akses Mudah Kepemilikan Properti",
-    "description": "Dapatkan informasi ketersediaan unit, rincian cicilan, hingga jadwal kunjungan lokasi langsung bersama tim pemasaran.",
+    "description": "Pilih layanan yang Anda butuhkan — formulir di bawah akan otomatis menyesuaikan agar pesan langsung rapi terkirim ke WhatsApp marketing.",
     "items": [
       {
         "icon": "home",
         "title": "Jadwal Survey",
         "subtitle": "Kunjungi rumah contoh",
+        "purposeValue": "Jadwal Survey & Rumah Contoh",
         "message": "Halo Aryaguna Land, saya ingin menjadwalkan survey lokasi dan melihat rumah contoh."
       },
       {
         "icon": "calc",
         "title": "Simulasi KPR",
         "subtitle": "DP ringan & tenor fleksibel",
+        "purposeValue": "Simulasi KPR & Promo Cicilan",
         "message": "Halo Aryaguna Land, boleh minta simulasi KPR dan informasi promo cicilan terbaru?"
       },
       {
         "icon": "doc",
         "title": "E-Brochure & Pricelist",
         "subtitle": "Siteplan & daftar harga",
+        "purposeValue": "E-Brochure, Siteplan & Pricelist",
         "message": "Halo Aryaguna Land, saya ingin meminta e-brochure, siteplan, dan pricelist terbaru."
       }
     ]
@@ -297,17 +300,17 @@
     "enabled": true,
     "eyebrow": "KONSULTASI & SURVEI LOKASI",
     "title": "Siap melihat langsung kawasan dan rumah contoh?",
-    "description": "Jadwalkan kunjungan privat di Marketing Gallery kami atau minta e-brochure lengkap untuk dipelajari bersama keluarga.",
-    "ctaLabel": "Atur Jadwal Kunjungan",
+    "description": "Pilih unit yang Anda minati di formulir bawah — seluruh data tersusun otomatis dan langsung terkirim ke WhatsApp tim kami.",
+    "ctaLabel": "Isi Formulir Sekarang",
     "ctaHref": "#kontak",
     "image": "gambar/closing.jpg",
     "imageAlt": "Suasana kawasan hunian modern pada waktu senja"
   },
   "contact": {
     "enabled": true,
-    "eyebrow": "05 / HUBUNGI KAMI",
-    "title": "Marketing Gallery & Informasi Proyek.",
-    "description": "Tim konsultan properti kami siap membantu pertanyaan seputar ketersediaan unit, rincian harga, maupun proses KPR.",
+    "eyebrow": "05 / FORMULIR & KONTAK",
+    "title": "Pilih Unit & Kirim Langsung ke WhatsApp.",
+    "description": "Tidak perlu menunggu format manual lewat chat. Centang kawasan atau tipe rumah yang diminati, lengkapi data singkat, lalu kirim langsung ke tim marketing kami.",
     "companyName": "PT. Aryaguna Land Propertindo",
     "address": "Jl. Boulevard Utama No. 12, Marketing Gallery Aryaguna Land, Jakarta Selatan 12190",
     "hours": "Senin – Minggu, 09.00 – 17.00 WIB",
@@ -321,19 +324,46 @@
     "mapsUrl": "https://maps.google.com/?q=Jakarta+Selatan",
     "formEnabled": true,
     "formEndpoint": "",
-    "formNote": "Isi data singkat di bawah ini untuk menerima pricelist, siteplan, atau undangan jadwal survey lokasi.",
+    "formNote": "Data Anda diformat rapi otomatis menjadi pesan WhatsApp ke Marketing Gallery kami.",
     "formFields": {
+      "step1Title": "1. Pilih Kawasan / Tipe Unit",
+      "step1Hint": "Bisa pilih lebih dari satu unit sekaligus.",
+      "otherUnitLabel": "Belum yakin — minta rekomendasi sesuai budget",
+      "step2Title": "2. Data Anda & Kebutuhan",
+      "purposeLabel": "Keperluan",
+      "purposes": [
+        "Jadwal Survey & Rumah Contoh",
+        "E-Brochure, Siteplan & Pricelist",
+        "Simulasi KPR & Promo Cicilan",
+        "Booking / Cek Ketersediaan Unit"
+      ],
       "nameLabel": "Nama Lengkap",
-      "namePlaceholder": "Nama Anda",
-      "companyLabel": "Proyek / Tipe Diminati",
-      "companyPlaceholder": "Contoh: The Verdant Cluster",
-      "messageLabel": "Pesan / Rencana Pembayaran",
-      "messagePlaceholder": "Contoh: Minta pricelist & jadwal survey akhir pekan",
-      "submitLabel": "Kirim Permintaan",
+      "namePlaceholder": "Contoh: Budi Santoso",
+      "phoneLabel": "No. WhatsApp / HP",
+      "phonePlaceholder": "Contoh: 0812 3456 7890",
+      "paymentLabel": "Rencana Pembayaran",
+      "paymentOptions": [
+        "KPR Bank",
+        "Tunai Bertahap (Cicil Developer)",
+        "Tunai Keras (Cash)",
+        "Masih Konsultasi"
+      ],
+      "dateLabel": "Rencana Tanggal Survey (Opsional)",
+      "sessionLabel": "Sesi Kunjungan",
+      "visitSessions": [
+        "Fleksibel",
+        "Pagi (09.00 – 12.00 WIB)",
+        "Siang (12.00 – 15.00 WIB)",
+        "Sore (15.00 – 17.00 WIB)"
+      ],
+      "messageLabel": "Catatan Tambahan (Opsional)",
+      "messagePlaceholder": "Contoh: Budget kisaran Rp 1,5 M, minta info promo DP & angsuran",
+      "submitLabel": "Kirim Form ke WhatsApp",
+      "submitHelper": "Otomatis membuka WhatsApp dengan ringkasan pilihan unit Anda.",
       "sendingText": "Mengirim…",
       "successText": "Permintaan terkirim. Tim kami akan segera menghubungi Anda.",
       "errorText": "Permintaan belum terkirim. Silakan coba lagi atau hubungi lewat WhatsApp.",
-      "waSuccessText": "Membuka WhatsApp dengan pesan Anda…"
+      "waSuccessText": "Format pesan siap & membuka WhatsApp…"
     }
   },
   "footer": {
@@ -359,9 +389,9 @@
     "announcementRight": "SHM & PBG CLEAR  •  EST. 2014",
     "heroScroll": "GULIR KE BAWAH ↓",
     "introImageFallback": "PROJECT SHOWCASE",
-    "unitCta": "Tanya Unit Ini",
-    "contactEyebrow": "INQUIRY & SURVEY",
-    "contactPanelTitle": "Dapatkan pricelist atau atur kunjungan lokasi.",
+    "unitCta": "Pilih Unit Ini",
+    "contactEyebrow": "FORMULIR ONLINE",
+    "contactPanelTitle": "Konsultasi & Jadwal Survey",
     "contactCompany": "Pengembang",
     "contactAddress": "Marketing Gallery",
     "contactHours": "Jam Operasional",
