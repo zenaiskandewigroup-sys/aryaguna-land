@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aryaguna-land.vercel.app/sitemap.xml
